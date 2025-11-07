@@ -44,3 +44,5 @@ defined('PREVENT_DIRECT_ACCESS') OR exit('No direct script access allowed');
 */
 
 $router->get('/', 'Welcome::index');
+$router->get('/upload', 'EmailController::upload');
+$router->post('/upload', 'EmailController::upload');
